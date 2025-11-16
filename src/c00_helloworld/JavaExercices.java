@@ -26,7 +26,7 @@ public class JavaExercices {
 
         // 8. Imprime un diseño ASCII (por ejemplo, una cara feliz usando símbolos).
 
-        //No es runneable.
+        //No es runneable..
 
         //10. Intenta cambiar el nombre del archivo a uno diferente del de la clase y compílalo. ¿Qué pasa?
     }
